@@ -1,9 +1,11 @@
+
 # Terraform
 .terraform/
 *.tfstate
 *.tfstate.*
 *.tfvars
 !*.tfvars.example
+.terraform.lock.hcl
 
 # Crash logs
 crash.log
@@ -11,3 +13,9 @@ crash.*.log
 
 # Secrets
 .env
+.env.*
+!.env.example
+
+# Sensitive files
+*.pem
+*.key
